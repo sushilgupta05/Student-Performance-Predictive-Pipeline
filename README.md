@@ -21,12 +21,6 @@
 
 > The data consists of 8 column and 1000 rows.
 
-
-
-![Screenshot (31)](https://user-images.githubusercontent.com/117899107/236662915-b1bbd1db-3cbc-444a-a9b8-d4f7b1443dfd.png)
-
-
-
 For Deployment: (AWS Elastic Beanstalk) (step by step)
 make: make a folder: .ebextension>python.config>
 ~~~
